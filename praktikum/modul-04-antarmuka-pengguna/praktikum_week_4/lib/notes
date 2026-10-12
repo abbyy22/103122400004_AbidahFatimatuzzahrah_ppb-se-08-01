@@ -1,0 +1,13 @@
+body: Center(
+          child: Text('Hi, kenalin. gue adalah seorang Flutter Developer yang sedang belajar Flutter. Semoga bisa cepat mahir dan bisa bikin aplikasi keren.', 
+          style: TextStyle(fontSize: 24, color: Colors.red),
+          maxLines: 2, // ini biar teksnya cuma dua baris
+          overflow: TextOverflow.ellipsis, // ini biar teksnya kepotong kalo kebanyakan, diganti sama titik-titik
+          ),
+        ),
+
+
+
+running ada 2
+ctrl + c, y, flutter running
+yang cepet tinggal pencet r di terminnaall
